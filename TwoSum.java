@@ -11,8 +11,3 @@ System.out.println(i + " " + j);
 }
 }
 }
-cd two-sum # go into the folder
-javac TwoSum.java # compile
-java TwoSum # run, prints: 0 1
-echo "*.class" > .gitignore # keep compiled files off GitHub
-  
